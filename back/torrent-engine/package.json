@@ -1,0 +1,14 @@
+{
+  "name": "torrent-streamer-local-engine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "webtorrent": "^3.0.21"
+  },
+  "allowScripts": {
+    "node-datachannel@0.32.3": true
+  }
+}
